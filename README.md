@@ -1,5 +1,10 @@
 # Serilog.Extensions.Logging.File&nbsp;[![Build status](https://github.com/serilog/serilog-extensions-logging-file/actions/workflows/ci.yml/badge.svg?branch=dev)](https://github.com/serilog/serilog-extensions-logging-file/actions)&nbsp;[![NuGet Version](http://img.shields.io/nuget/v/Serilog.Extensions.Logging.File.svg?style=flat)](https://www.nuget.org/packages/Serilog.Extensions.Logging.File/)
 
+> [!IMPORTANT]
+> _Serilog.Extensions.Logging.File_ development has moved. This core part of the Serilog ecosystem is now maintained in `serilog/serilog`.
+>
+> [Jump to the source code and updated README here.](https://github.com/serilog/serilog/tree/main/src/Serilog.Extensions.Logging.File/README.md)
+
 This package makes it a one-liner - `loggingBuilder.AddFile()` - to configure top-quality file logging for ASP.NET Core apps.
 
  * Text or JSON file output
